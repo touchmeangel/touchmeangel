@@ -12,9 +12,3 @@ My clients’ success is always the top priority. I focus on delivering reliable
 - [x] Built and delivered **hundreds of projects** in Web2 & Web3: bots, dashboards, claimers, swappers, browser extensions, smart contracts, APIs, and automation tools, ML algorithms.
       
 - [x] Passionate about development for over 4 years and currently pursuing a **Computer Science degree**, giving me both practical and academic grounding.
-
-### Hire
-- [x] Open to part-time job, freelance contracts, long-term collaborations, and technical partnerships.
-
-### Contact
-<b>Reach me on Telegram at [@touchmeh](https://t.me/touchmeh).
