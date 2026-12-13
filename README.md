@@ -5,7 +5,7 @@ I build software in Python and Go. My background is in backend services, automat
 ## Selected projects
 
 - **[Minsky Revisited](https://github.com/touchmeangel/minsky_revisited)** — A multilayer perceptron in Python and NumPy that learns XOR. I implemented the forward pass, backpropagation, and gradient descent by hand.
-- **RoX runtime** — An AI agent runtime I built with isolated Kubernetes workloads, model routing, and provider failover. I also built a web interface to start runs and inspect their outputs.
+- **[RoX runtime](https://github.com/touchmeangel/rox_agent)** — An AI agent runtime I built with isolated Kubernetes workloads, model routing, and provider failover. I also built a web interface to start runs and inspect their outputs.
 - **[protogod](https://github.com/touchmeangel/protogod)** — A Go data collector that combines protocol metrics with social signals and normalizes them into a common format.
 
 ## Current focus
