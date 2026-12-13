@@ -1,14 +1,13 @@
-### I'm a ML Engineer specializing in distributed systems
+# Machine learning, data pipelines, and backend systems
 
-I build web apps, APIs, bots, and blockchain tools, anything you can only think of. 
-My clients’ success is always the top priority. I focus on delivering reliable results while building long-term collaborations.
+I build software in Python and Go. My background is in backend services, automation, and client projects, including a team AI deployment. My current focus is machine learning and the engineering around it, from collecting data to evaluating models and running them reliably.
 
-### What I Do
-- [x] **ML / AI** - Experience in developing and deploying AI solutions at scale. Expertise in deep learning, analyzing and computer vision with a proven track record of building production-ready models that drive business impact. Strong foundation in Python, TensorFlow, PyTorch, CUDA, HuggingFace, and cloud platforms, you name it.
+## Selected projects
 
-- [x] **Backend & Services** — High-performance backend systems, APIs, services, and automation pipelines. Go is my go-to for scalable and concurrent workloads, especially in bot-heavy or service-oriented projects.  
+- **[Minsky Revisited](https://github.com/touchmeangel/minsky_revisited)** — A multilayer perceptron in Python and NumPy that learns XOR. I implemented the forward pass, backpropagation, and gradient descent by hand.
+- **RoX runtime** — An AI agent runtime I built with isolated Kubernetes workloads, model routing, and provider failover. I also built a web interface to start runs and inspect their outputs.
+- **[protogod](https://github.com/touchmeangel/protogod)** — A Go data collector that combines protocol metrics with social signals and normalizes them into a common format.
 
-### My Experience
-- [x] Built and delivered **hundreds of projects** in Web2 & Web3: bots, dashboards, claimers, swappers, browser extensions, smart contracts, APIs, and automation tools, ML algorithms.
-      
-- [x] Passionate about development for over 4 years and currently pursuing a **Computer Science degree**, giving me both practical and academic grounding.
+## Current focus
+
+I'm building a price prediction project, starting with data collection, simple baselines, and time-based evaluation. I'm interested in ML engineering, applied research, and AI infrastructure. I'm also open to backend and quant engineering roles where I can work on data and systems.
